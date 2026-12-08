@@ -92,6 +92,18 @@ export function Hero() {
       {/* Layer 3 — technical grid */}
       <div className="absolute inset-0 bg-grid-hero opacity-50 [mask-image:radial-gradient(ellipse_65%_60%_at_50%_25%,black,transparent)]" />
 
+      {/* Cinematic VFX overlay: animated orbital rings, HUD marks and scan light. */}
+      <div className="hero-vfx" aria-hidden="true">
+        <div className="hero-vfx-orbit hero-vfx-orbit-one"><span /></div>
+        <div className="hero-vfx-orbit hero-vfx-orbit-two"><span /></div>
+        <div className="hero-vfx-aura" />
+        <div className="hero-vfx-scan" />
+        <div className="hero-vfx-crosshair hero-vfx-crosshair-one" />
+        <div className="hero-vfx-crosshair hero-vfx-crosshair-two" />
+        <div className="hero-vfx-corner hero-vfx-corner-one" />
+        <div className="hero-vfx-corner hero-vfx-corner-two" />
+      </div>
+
       <div className="container-page relative grid lg:grid-cols-[1.05fr_0.95fr] gap-12 lg:gap-8 items-center">
         {/* LEFT — foreground typography */}
         <motion.div style={{ y: textY }}>
