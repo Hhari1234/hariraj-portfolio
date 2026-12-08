@@ -8,6 +8,7 @@ import { CustomCursor } from "@/components/ui/CustomCursor";
 const About = lazy(() => import("@/components/sections/About").then((m) => ({ default: m.About })));
 const Skills = lazy(() => import("@/components/sections/Skills").then((m) => ({ default: m.Skills })));
 const Experience = lazy(() => import("@/components/sections/Experience").then((m) => ({ default: m.Experience })));
+const DevOpsProjects = lazy(() => import("@/components/sections/DevOpsProjects").then((m) => ({ default: m.DevOpsProjects })));
 const FeaturedProject = lazy(() => import("@/components/sections/FeaturedProject").then((m) => ({ default: m.FeaturedProject })));
 const Projects = lazy(() => import("@/components/sections/Projects").then((m) => ({ default: m.Projects })));
 const Certifications = lazy(() => import("@/components/sections/Certifications").then((m) => ({ default: m.Certifications })));
@@ -37,6 +38,7 @@ function App() {
           <About />
           <Skills />
           <Experience />
+          <DevOpsProjects />
           <FeaturedProject />
           <Projects />
           <Certifications />
