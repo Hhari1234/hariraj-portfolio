@@ -88,7 +88,7 @@ export const aboutFocusAreas = [
     id: "devops",
     title: "DevOps & Platform Engineering",
     description:
-      "CI/CD automation, container workflows, Kubernetes delivery, infrastructure as code, security scanning, and observability."
+      "CI/CD automation, container workflows, Kubernetes delivery, infrastructure as code, security scanning, and observability.",
     icon: "terminal",
   },
 ];
