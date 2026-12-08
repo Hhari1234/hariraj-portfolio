@@ -16,22 +16,23 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/hariraj-k-63735b261/",
   github: "https://github.com/Hhari1234",
   graduationYear: "2026",
-  primaryTitle: "Software Engineer",
+  primaryTitle: "DevOps Engineer",
   roles: [
+    "DevOps Engineer",
     "Software Engineer",
-    "AI Developer",
     "Backend Developer",
     "Full Stack Developer",
   ],
   summary:
     "Aspiring Software Engineer with an Integrated M.Tech in Software Engineering and internship experience at Nokia in Java backend development, software testing, and DevOps. Focused on building intelligent software, scalable backend systems, and modern full-stack applications.",
   heroDescription:
-    "Build intelligent software, scalable backend systems, and modern full-stack applications.",
+    "Designing dependable delivery systems through CI/CD automation, containers, infrastructure as code, and observability — grounded in software engineering.",
   resumeUrl: "/resume.pdf",
 };
 
 export const navLinks: NavLink[] = [
   { label: "Home", href: "#home" },
+  { label: "Case Studies", href: "#devops-projects" },
   { label: "About", href: "#about" },
   { label: "Skills", href: "#skills" },
   { label: "Experience", href: "#experience" },
@@ -85,9 +86,9 @@ export const aboutFocusAreas = [
   },
   {
     id: "devops",
-    title: "DevOps & Testing",
+    title: "DevOps & Platform Engineering",
     description:
-      "Docker-based pipelines, JUnit/JaCoCo coverage, SonarQube quality gates, and Linux/Gradle build workflows.",
+      "CI/CD automation, container workflows, Kubernetes delivery, infrastructure as code, security scanning, and observability."
     icon: "terminal",
   },
 ];
@@ -127,13 +128,13 @@ export const skillCategories: SkillCategory[] = [
     id: "devops",
     label: "DevOps",
     icon: "shield-check",
-    skills: ["Docker", "Git", "Linux", "Gradle", "Maven", "Shell Scripting"],
+    skills: ["Docker", "Kubernetes", "GitHub Actions", "Jenkins", "Terraform", "Ansible", "Helm", "Linux", "Gradle", "Maven", "Shell Scripting"],
   },
   {
     id: "testing",
     label: "Testing",
     icon: "terminal",
-    skills: ["JUnit", "JaCoCo", "SonarQube", "Postman", "JIRA"],
+    skills: ["JUnit", "JaCoCo", "SonarQube", "Trivy", "Prometheus", "Grafana", "Postman", "JIRA"],
   },
 ];
 
