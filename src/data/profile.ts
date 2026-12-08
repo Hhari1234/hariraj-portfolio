@@ -19,8 +19,9 @@ export const profile = {
   primaryTitle: "Software Engineer",
   roles: [
     "Software Engineer",
-    "AI Developer",
+    "DevOps Engineer",
     "Backend Developer",
+    "AI Developer",
     "Full Stack Developer",
   ],
   summary:
