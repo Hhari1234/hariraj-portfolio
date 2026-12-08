@@ -91,6 +91,7 @@ export function Hero() {
 
       {/* Layer 3 — technical grid */}
       <div className="absolute inset-0 bg-grid-hero opacity-50 [mask-image:radial-gradient(ellipse_65%_60%_at_50%_25%,black,transparent)]" />
+
       <div className="container-page relative grid lg:grid-cols-[1.05fr_0.95fr] gap-12 lg:gap-8 items-center">
         {/* LEFT — foreground typography */}
         <motion.div style={{ y: textY }}>
