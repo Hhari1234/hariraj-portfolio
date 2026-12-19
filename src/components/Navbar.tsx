@@ -39,6 +39,7 @@ export function Navbar() {
   }, [open]);
 
   return (
+    <>
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-[background-color,border-color] duration-500 ${
         scrolled || open ? "border-b border-line bg-paper/90 backdrop-blur-md" : "border-b border-transparent"
@@ -88,9 +89,10 @@ export function Navbar() {
         </button>
       </nav>
 
+    </header>
       <div
         id="mobile-menu"
-        className={`fixed inset-x-0 top-16 bottom-0 bg-paper px-6 pt-6 pb-10 md:px-10 lg:hidden ${open ? "block" : "hidden"}`}
+        className={`fixed inset-x-0 top-16 bottom-0 z-40 overflow-y-auto bg-paper px-6 pt-6 pb-10 md:px-10 lg:hidden ${open ? "block" : "hidden"}`}
       >
         <ul className="flex flex-col">
           {nav.map((n) => (
@@ -110,6 +112,6 @@ export function Navbar() {
           Download Resume
         </a>
       </div>
-    </header>
+    </>
   );
 }

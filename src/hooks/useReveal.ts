@@ -26,7 +26,36 @@ export function useReveal() {
       },
       { rootMargin: "0px 0px -12% 0px", threshold: 0.05 },
     );
-    els.forEach((el) => io.observe(el));
-    return () => io.disconnect();
+    const show = (el: HTMLElement) => {
+      el.classList.add("is-visible");
+      io.unobserve(el);
+    };
+    // The hero is the first screen: animate it in immediately rather than waiting for a threshold,
+    // so its buttons are never hidden on short viewports.
+    document.querySelectorAll<HTMLElement>("#top [data-reveal]").forEach(show);
+    els.forEach((el) => {
+      if (!el.classList.contains("is-visible")) io.observe(el);
+    });
+    // Fallback: a fast scroll or an anchor jump can carry an element past the viewport without the
+    // observer ever seeing it intersect. Reveal anything whose top is already above the fold line.
+    let raf = 0;
+    const sweep = () => {
+      raf = 0;
+      const line = window.innerHeight * 0.88;
+      for (const el of els) {
+        if (!el.classList.contains("is-visible") && el.getBoundingClientRect().top < line) show(el);
+      }
+    };
+    const onScroll = () => {
+      if (!raf) raf = requestAnimationFrame(sweep);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("hashchange", onScroll);
+    return () => {
+      io.disconnect();
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("hashchange", onScroll);
+      if (raf) cancelAnimationFrame(raf);
+    };
   }, []);
 }

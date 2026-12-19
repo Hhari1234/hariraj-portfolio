@@ -20,10 +20,10 @@ export function Hero() {
           <span className="text-muted">{profile.lastName}.</span>
         </h1>
 
-        <p className="mt-8 flex flex-wrap gap-x-3 gap-y-1 text-lg font-medium md:text-2xl" data-reveal>
+        <p className="mt-8 flex flex-col gap-y-1 text-lg sm:flex-row sm:flex-wrap sm:gap-x-3 font-medium md:text-2xl" data-reveal>
           {profile.roles.map((r, i) => (
             <span key={r} className="flex items-center gap-3">
-              {i > 0 && <span className="text-line" aria-hidden="true">|</span>}
+              {i > 0 && <span className="hidden text-line sm:inline" aria-hidden="true">|</span>}
               {r}
             </span>
           ))}

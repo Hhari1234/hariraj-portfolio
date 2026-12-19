@@ -11,21 +11,21 @@ export function About() {
         </SectionHeader>
 
         <div className="mt-16 grid gap-10 md:grid-cols-12 md:gap-8 lg:mt-24" data-reveal-group>
-          <figure className="overflow-hidden bg-placeholder md:col-span-5 lg:col-span-4 lg:col-start-4" data-reveal>
+          <figure className="w-full max-w-72 self-start md:col-span-5 lg:col-span-4 lg:col-start-4" data-reveal>
             <picture>
               <source
                 type="image/webp"
-                srcSet="/images/hariraj-kuragayala-480.webp 480w, /images/hariraj-kuragayala-960.webp 960w"
-                sizes="(min-width: 1024px) 30vw, (min-width: 768px) 40vw, 100vw"
+                srcSet="/images/hariraj-profile-200.webp 200w, /images/hariraj-profile-400.webp 400w"
+                sizes="288px"
               />
               <img
-                className="aspect-4/5 w-full object-cover"
-                src="/images/hariraj-kuragayala-960.jpg"
-                srcSet="/images/hariraj-kuragayala-480.jpg 480w, /images/hariraj-kuragayala-960.jpg 960w"
-                sizes="(min-width: 1024px) 30vw, (min-width: 768px) 40vw, 100vw"
+                className="aspect-square w-full bg-placeholder object-cover"
+                src="/images/hariraj-profile-400.jpg"
+                srcSet="/images/hariraj-profile-200.jpg 200w, /images/hariraj-profile-400.jpg 400w"
+                sizes="288px"
                 alt="Portrait of Hariraj Kuragayala"
-                width="960"
-                height="1200"
+                width="400"
+                height="400"
                 loading="lazy"
                 decoding="async"
               />
