@@ -27,7 +27,7 @@ export function Experience() {
                       alt="Nokia company logo"
                       width="200"
                       height="200"
-                      className="size-10 shrink-0 rounded-md object-contain md:size-12"
+                      className="size-12 shrink-0 rounded-lg object-contain md:size-16"
                       loading="lazy"
                       decoding="async"
                     />

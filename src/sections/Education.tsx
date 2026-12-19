@@ -12,14 +12,14 @@ export function Education() {
         </SectionHeader>
 
         <div className="mt-16 grid gap-12 lg:mt-24 lg:grid-cols-12 lg:gap-8" data-reveal-group>
-          <div className="flex items-center gap-4 md:gap-5 lg:col-span-6 lg:col-start-4" data-reveal>
+          <div className="flex flex-col items-start gap-4 sm:flex-row sm:items-center md:gap-5 lg:col-span-6 lg:col-start-4" data-reveal>
             {/* Multiply blends the logo's white background into the page colour; the logo's own colours are untouched. */}
             <img
               src="/assets/logos/vit-logo.jpg"
               alt="VIT Vellore university logo"
               width="400"
               height="225"
-              className="h-auto w-[72px] shrink-0 object-contain mix-blend-multiply md:w-[90px] lg:-ml-[110px]"
+              className="h-auto w-28 shrink-0 object-contain mix-blend-multiply md:w-32 lg:-ml-40 lg:w-35"
               loading="lazy"
               decoding="async"
             />
