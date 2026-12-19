@@ -5,8 +5,8 @@ export const profile = {
   name: "Hariraj Kuragayala",
   firstName: "Hariraj",
   lastName: "Kuragayala",
-  title: "Software Engineer | Backend Developer | Full Stack Developer",
-  roles: ["Software Engineer", "Backend Developer", "Full Stack Developer"],
+  title: "Software Engineer | Backend Developer | Full Stack Developer | DevOps Engineer",
+  roles: ["Software Engineer", "Backend Developer", "Full Stack Developer", "DevOps Engineer"],
   intro:
     "Software Engineering graduate from VIT Vellore with hands-on experience in Java engineering, backend development, full-stack applications, DevOps automation and AI-powered developer tools. Previously worked as a Software Engineering Intern at Nokia, contributing to software quality improvements, testing and engineering activities.",
   status: "Software Engineering graduate (2026) · open to full-time roles",
