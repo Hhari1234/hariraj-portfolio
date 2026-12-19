@@ -2,6 +2,7 @@ import { ArrowUpRight } from "lucide-react";
 import { featured, gallery, type Project } from "@/data/content";
 import { SectionHeader } from "@/components/SectionHeader";
 import { GitHubIcon } from "@/components/Icons";
+import { TechLabel } from "@/components/TechLabel";
 
 function Links({ p, small = false }: { p: Project; small?: boolean }) {
   return (
@@ -84,9 +85,9 @@ export function Projects() {
                   <p className="rounded-full border border-ink px-3 py-1 text-caption font-medium uppercase">{p.note}</p>
                 )}
                 <p className="text-[1.0625rem]/relaxed text-muted">{p.summary}</p>
-                <ul className="flex flex-wrap gap-x-4 gap-y-1 text-caption font-medium uppercase" aria-label="Technologies">
+                <ul className="flex flex-wrap gap-x-4 gap-y-1.5 text-caption font-medium uppercase" aria-label="Technologies">
                   {p.stack.map((s) => (
-                    <li key={s}>{s}</li>
+                    <li key={s}><TechLabel name={s} size={14} /></li>
                   ))}
                 </ul>
                 <div className="mt-2">
@@ -112,7 +113,7 @@ export function Projects() {
                 <p className="text-muted">{p.summary}</p>
                 <ul className="flex flex-wrap gap-2" aria-label="Technologies">
                   {p.stack.map((s) => (
-                    <li key={s} className="tag">{s}</li>
+                    <li key={s} className="tag"><TechLabel name={s} size={14} /></li>
                   ))}
                 </ul>
                 <div className="mt-auto pt-3">

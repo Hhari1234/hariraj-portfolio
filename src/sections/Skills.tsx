@@ -1,5 +1,6 @@
 import { skills } from "@/data/content";
 import { SectionHeader } from "@/components/SectionHeader";
+import { TechLabel } from "@/components/TechLabel";
 
 export function Skills() {
   return (
@@ -15,7 +16,7 @@ export function Skills() {
               <h3 className="text-xl font-medium tracking-tight lg:col-span-3">{g.name}</h3>
               <ul className="flex flex-wrap gap-2 lg:col-span-9" aria-label={g.name}>
                 {g.items.map((s) => (
-                  <li key={s} className="tag text-[0.9375rem]">{s}</li>
+                  <li key={s} className="tag text-[0.9375rem]"><TechLabel name={s} size={16} /></li>
                 ))}
               </ul>
             </div>

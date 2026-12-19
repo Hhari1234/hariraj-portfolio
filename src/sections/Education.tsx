@@ -19,7 +19,7 @@ export function Education() {
               alt="VIT Vellore university logo"
               width="400"
               height="225"
-              className="h-auto w-28 shrink-0 object-contain mix-blend-multiply md:w-32 lg:-ml-40 lg:w-35"
+              className="h-auto w-44 shrink-0 object-contain mix-blend-multiply sm:w-36 md:w-40 lg:-ml-65 lg:w-60"
               loading="lazy"
               decoding="async"
             />
