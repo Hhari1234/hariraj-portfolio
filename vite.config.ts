@@ -15,16 +15,5 @@ export default defineConfig({
   },
   build: {
     sourcemap: false,
-    rollupOptions: {
-      output: {
-        manualChunks(id: string) {
-          if (id.includes('node_modules')) {
-            if (id.includes('three')) return 'three'
-            if (id.includes('@react-three')) return 'r3f'
-            if (id.includes('framer-motion')) return 'motion'
-          }
-        },
-      },
-    },
   },
 })

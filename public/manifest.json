@@ -1,16 +1,14 @@
 {
-  "name": "Hariraj Kuragayala | Software Engineer & AI Developer",
+  "name": "Hariraj Kuragayala | Software Engineer",
   "short_name": "Hariraj K.",
-  "description": "Software Engineer and AI Developer portfolio.",
+  "description": "Portfolio of Hariraj Kuragayala, Software Engineer, Backend and Full Stack Developer.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#05070d",
-  "theme_color": "#05070d",
+  "background_color": "#f4f4f1",
+  "theme_color": "#f4f4f1",
   "icons": [
-    {
-      "src": "/favicon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
-    }
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
   ]
 }

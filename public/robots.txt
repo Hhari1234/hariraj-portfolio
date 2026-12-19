@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hariraj-portfolio.vercel.app/sitemap.xml
+Sitemap: https://hariraj-portfolio-1.vercel.app/sitemap.xml
