@@ -18,7 +18,22 @@ export function Experience() {
           <div className="lg:col-span-9" data-reveal>
             <div className="flex flex-wrap items-center gap-3">
               <h3 className="text-3xl/tight font-medium tracking-tight md:text-4xl/tight">
-                {x.role} <span className="text-muted">— {x.company}</span>
+                {x.role}{" "}
+                <span className="text-muted">
+                  —{" "}
+                  <span className="inline-flex items-center gap-2.5 align-middle md:gap-3">
+                    <img
+                      src="/assets/logos/nokia-logo.jpeg"
+                      alt="Nokia company logo"
+                      width="200"
+                      height="200"
+                      className="size-10 shrink-0 rounded-md object-contain md:size-12"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    {x.company}
+                  </span>
+                </span>
               </h3>
               <span className="rounded-full border border-ink px-3 py-1 text-caption font-medium uppercase">{x.type}</span>
             </div>

@@ -12,13 +12,25 @@ export function Education() {
         </SectionHeader>
 
         <div className="mt-16 grid gap-12 lg:mt-24 lg:grid-cols-12 lg:gap-8" data-reveal-group>
-          <div className="lg:col-span-6 lg:col-start-4" data-reveal>
-            <p className="text-caption font-medium uppercase text-muted">{degree.period}</p>
-            <h3 className="mt-2 text-3xl/tight font-medium tracking-tight">{degree.degree}</h3>
-            <p className="mt-2 text-lg">{degree.school}</p>
-            <p className="mt-4 inline-block rounded-full border border-ink px-3 py-1 text-caption font-medium uppercase">
-              {degree.detail}
-            </p>
+          <div className="flex items-center gap-4 md:gap-5 lg:col-span-6 lg:col-start-4" data-reveal>
+            {/* Multiply blends the logo's white background into the page colour; the logo's own colours are untouched. */}
+            <img
+              src="/assets/logos/vit-logo.jpg"
+              alt="VIT Vellore university logo"
+              width="400"
+              height="225"
+              className="h-auto w-[72px] shrink-0 object-contain mix-blend-multiply md:w-[90px] lg:-ml-[110px]"
+              loading="lazy"
+              decoding="async"
+            />
+            <div className="min-w-0">
+              <p className="text-caption font-medium uppercase text-muted">{degree.period}</p>
+              <h3 className="mt-2 text-3xl/tight font-medium tracking-tight text-balance">{degree.degree}</h3>
+              <p className="mt-2 text-lg">{degree.school}</p>
+              <p className="mt-4 inline-block rounded-full border border-ink px-3 py-1 text-caption font-medium uppercase">
+                {degree.detail}
+              </p>
+            </div>
           </div>
           <ul className="space-y-6 lg:col-span-3" data-reveal>
             {school.map((e) => (
